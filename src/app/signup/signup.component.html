@@ -1,8 +1,51 @@
-<div class="auth-container">
-  <h2>Sign Up</h2>
-  <input type="text" placeholder="Full Name" />
-  <input type="email" placeholder="Email" />
-  <input type="password" placeholder="Password" />
-  <button>Register</button>
-  <p class="link">Already have an account? <a routerLink="/login">Login</a></p>
-</div>
+<div class="signup-container">
+  <div class="signup-card">
+    <h3 class="text-center">Sign up</h3>
+
+    <form (ngSubmit)="onSignUp()" #signupForm="ngForm">
+
+      <!-- Name -->
+      <div class="mb-3">
+        <input 
+          type="text" 
+          class="form-control" 
+          placeholder="Userame" 
+          [(ngModel)]="name" 
+          name="name" 
+          required>
+      </div>
+
+      <!-- Email -->
+      <div class="mb-3">
+        <input 
+          type="email" 
+          class="form-control" 
+          placeholder="Email" 
+          [(ngModel)]="email" 
+          name="email" 
+          required>
+      </div>
+
+      <!-- Password -->
+      <div class="mb-3">
+        <input 
+          type="password" 
+          class="form-control" 
+          placeholder="Password" 
+          [(ngModel)]="password" 
+          name="password" 
+          required>
+      </div>
+
+      <!-- Sign Up Button -->
+      <button 
+        type="submit" 
+        class="btn btn-primary w-100">
+        Sign Up
+      </button>
+
+      <!-- Login Link -->
+      <p class="text-center black mt-3 small">
+        Already have an account? <a routerLink="/login">Log In </a>
+      </p>
+      

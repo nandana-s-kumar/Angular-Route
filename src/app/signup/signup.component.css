@@ -1,0 +1,60 @@
+/* Full page centering */
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #5ff0b4;
+}
+
+/* Card */
+.signup-card {
+  width: 350px;
+  background: #b2a7c7;
+  padding: 50px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+.signup-card h3 {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Input fields */
+.form-control {
+  height: 45px;
+  font-size: 14px;
+  border-radius: 6px;
+}
+
+.form-control:focus {
+  border-color: #010304;
+  box-shadow: 0 0 5px rgba(79, 172, 254, 0.4);
+}
+
+/* Button */
+.btn-primary {
+  background: #c8223d;
+  border: none;
+  height: 35px;
+}
+
+.btn-primary:hover {
+  background: #00c6ff;;
+}
+
+/* Divider */
+.divider {
+  text-align: center;
+  margin: 20px 0;
+  position: relative;
+}
+.divider span {
+  background: #fff;
+  padding: 30 10px;
+  position: relative;
+  z-index: 1;
+}
+
